@@ -37,7 +37,7 @@ export default function Home() {
               target="_blank"
               rel="noopener noreferrer"
             >
-              <TerminalIcon className="h-4 w-4" />
+              <TerminalIcon className="size-4" />
               GitHub
             </a>
           </Button>
